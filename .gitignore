@@ -15,5 +15,3 @@ Thumbs.db
 
 # Go
 vendor/
-*.mod
-*.sum
