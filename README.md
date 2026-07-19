@@ -244,4 +244,4 @@ MIT License — see [LICENSE](LICENSE) for details.
 
 ---
 
-**Built by [Jimmy Cheung](https://github.com/JimmyCheung)** — *Self-taught systems engineer targeting Stanford CS '28*
+**Built by [Jimmy Cheung](https://github.com/Jimmy-Cheung)** — *Self-taught systems engineer targeting Stanford CS '29*
